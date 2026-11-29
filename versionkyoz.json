@@ -3,27 +3,43 @@
   "url": "https://github.com/AcademyKyoZ/Z/releases/download/Z/Z.apk",
   "games": [
     {
-      "id": "wuwa", "name": "Wuthering Waves", "version": "2.10.5", "status": "ready", "tier": "free",
+      "id": "wuwa",
+      "name": "Wuthering Waves",
       "package": "com.kurogame.wutheringwaves.global",
+      "version": "2.10.5",
       "url": "https://github.com/AcademyKyoZ/Z/releases/download/Z/Ww.apk",
+      "status": "ready",
+      "tier": "free",
       "banner": "https://i.ibb.co/8DwHtsMR/35f81336-5beb-46dc-8c7a-a92fd98a6874.jpg"
     },
     {
-      "id": "sla", "name": "Solo Leveling:Arise", "version": "2.2.0", "status": "ready", "tier": "free",
+      "id": "sla",
+      "name": "Solo Leveling:Arise",
       "package": "com.netmarble.sololv",
+      "version": "2.2.0",
       "url": "https://github.com/AcademyKyoZ/Z/releases/download/Z/Sl.apk",
+      "status": "ready",
+      "tier": "free",
       "banner": "https://images.alphacoders.com/139/thumb-1920-1394862.jpg"
     },
     {
-      "id": "ae", "name": "Arknights: Endfield", "version": "2.0.0", "status": "ready", "tier": "free",
+      "id": "ae",
+      "name": "Arknights: Endfield",
       "package": "com.gryphline.endfield.gp",
+      "version": "2.0.0",
       "url": "https://github.com/AcademyKyoZ/Z/releases/download/Z/Ae.apk",
+      "status": "ready",
+      "tier": "free",
       "banner": "https://i.ibb.co/Tq7Sdj92/34ts0ov34gyf1.png"
     },
     {
-      "id": "gi", "name": "Genshin Impact", "version": "2.15.0", "status": "ready", "tier": "free",
+      "id": "gi",
+      "name": "Genshin Impact",
       "package": "com.miHoYo.GenshinImpact",
+      "version": "2.15.0",
       "url": "https://github.com/AcademyKyoZ/Z/releases/download/Z/GI.apk",
+      "status": "ready",
+      "tier": "free",
       "banner": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2024/08/genshin-impact-traveler-sitting-on-cliff-overlooking-mondstadt.jpg"
     }
   ]
