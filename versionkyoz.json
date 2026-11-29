@@ -9,7 +9,7 @@
       "version": "2.10.5",
       "url": "https://github.com/AcademyKyoZ/Z/releases/download/Z/Ww.apk",
       "status": "ready",
-      "tier": "free",
+      "tier": "premium",
       "banner": "https://i.ibb.co/8DwHtsMR/35f81336-5beb-46dc-8c7a-a92fd98a6874.jpg"
     },
     {
@@ -36,10 +36,10 @@
       "id": "gi",
       "name": "Genshin Impact",
       "package": "com.miHoYo.GenshinImpact",
-      "version": "2.15.0",
+      "version": "2.20.0",
       "url": "https://github.com/AcademyKyoZ/Z/releases/download/Z/GI.apk",
       "status": "ready",
-      "tier": "free",
+      "tier": "premium",
       "banner": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2024/08/genshin-impact-traveler-sitting-on-cliff-overlooking-mondstadt.jpg"
     }
   ]
